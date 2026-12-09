@@ -1,0 +1,1 @@
+The Yostena ZIP was inspected as a reference for the general student database features. This is a separately written implementation, not a renamed copy. The source archive contained 20 entries and 2 main Java source files.
