@@ -1,0 +1,104 @@
+{
+  "info": {
+    "_postman_id": "6e14b0a2-8d13-4e3a-9db3-6c8d13a2b579",
+    "name": "Hanan Seid - Spring AI Lab",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "GET and POST tests for the local Spring AI Ollama API."
+  },
+  "item": [
+    {
+      "name": "GET - Explain Spring Boot",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/ai/chat?prompt=Explain%20Spring%20Boot",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ai",
+            "chat"
+          ],
+          "query": [
+            {
+              "key": "prompt",
+              "value": "Explain Spring Boot"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST - Explain Spring AI",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Explain Spring AI in simple terms\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/ai/chat",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ai",
+            "chat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST - Reject blank prompt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"   \"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/ai/chat",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "ai",
+            "chat"
+          ]
+        }
+      }
+    }
+  ]
+}
