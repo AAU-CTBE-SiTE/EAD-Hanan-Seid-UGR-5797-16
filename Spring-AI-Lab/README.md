@@ -1,4 +1,4 @@
-# Hanan Seid - Spring AI Chat Lab
+# Spring AI Chat Lab
 
 A Spring Boot REST API that sends prompts to a locally running Ollama model through Spring AI's `ChatClient`.
 
